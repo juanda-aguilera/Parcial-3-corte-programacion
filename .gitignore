@@ -1,0 +1,8 @@
+target/
+*.db
+db.local.properties
+nbproject/private/
+nbactions.xml
+.idea/
+*.iml
+.vscode/
